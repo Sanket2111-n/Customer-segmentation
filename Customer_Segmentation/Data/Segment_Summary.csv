@@ -1,0 +1,4 @@
+Segment,CustomerCount,AvgRecency,AvgFrequency,AvgMonetary,AvgRFMScore
+High-Value,1675,25.5,8.4,4420.01,10.56
+Low-Value,1294,193.65,1.15,278.66,4.14
+Medium-Value,1370,78.94,2.17,837.45,6.94
